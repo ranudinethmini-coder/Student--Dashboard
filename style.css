@@ -1,11 +1,57 @@
+/* General Styling */
 body {
     font-family: Arial, sans-serif;
     background-color: #f1f5f9;
     margin: 0;
     padding: 30px;
+    color: #172554;
 }
 
-h1 {
+/* Login Page */
+#loginPage {
+    background: white;
+    max-width: 350px;
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #cbd5e1;
+    text-align: center;
+}
+
+#loginPage h1 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+/* Input Fields */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Dashboard */
+#dashboardPage h1 {
     color: #172554;
 }
 
@@ -17,6 +63,7 @@ p {
     color: #475569;
 }
 
+/* Dashboard Cards */
 .card {
     background: white;
     padding: 20px;
@@ -24,4 +71,20 @@ p {
     border-radius: 12px;
     box-shadow: 0 2px 8px #ddd;
     max-width: 300px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    #loginPage {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .card {
+        max-width: 100%;
+    }
 }
