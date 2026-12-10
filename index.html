@@ -6,32 +6,58 @@
 </head>
 <body>
 
-    <h1>Student Dashboard</h1>
-    <p>Welcome to my Dashboard!</p>
+    <!-- Login Page -->
+    <div id="loginPage">
+        <h1>Student Login</h1>
 
-    <div class="card">
-        <h2>Total Students</h2>
-        <h1 id="total">3</h1>
+        <input type="email" id="email"
+               placeholder="Enter Email">
+
+        <br><br>
+
+        <input type="password" id="password"
+               placeholder="Enter Password">
+
+        <br><br>
+
+        <button onclick="loginUser()">Login</button>
+
+        <p id="loginMessage"></p>
     </div>
 
-    <div class="card">
-        <h2>Active Students</h2>
-        <h1>3</h1>
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" style="display:none;">
+
+        <h1>Student Dashboard</h1>
+        <p>Welcome to my Dashboard!</p>
+
+        <button onclick="logoutUser()">Logout</button>
+
+        <div class="card">
+            <h2>Total Students</h2>
+            <h1 id="total">3</h1>
+        </div>
+
+        <div class="card">
+            <h2>Active Students</h2>
+            <h1>3</h1>
+        </div>
+
+        <h2>Add New Student</h2>
+
+        <input type="text" id="studentName"
+               placeholder="Enter student name">
+
+        <input type="text" id="studentId"
+               placeholder="Enter student ID">
+
+        <button onclick="addStudent()">Add Student</button>
+
+        <h2>Recent Students</h2>
+
+        <div id="students"></div>
+
     </div>
-
-    <h2>Add New Student</h2>
-
-    <input type="text" id="studentName"
-           placeholder="Enter student name">
-
-    <input type="text" id="studentId"
-           placeholder="Enter student ID">
-
-    <button onclick="addStudent()">Add Student</button>
-
-    <h2>Recent Students</h2>
-
-    <div id="students"></div>
 
     <script src="script.js"></script>
 
