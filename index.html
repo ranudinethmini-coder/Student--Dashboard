@@ -2,19 +2,38 @@
 <html>
 <head>
     <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <h1>Student Dashboard</h1>
     <p>Welcome to my Dashboard!</p>
 
-    <h2>Total Students: 120</h2>
-    <h2>Active Students: 95</h2>
+    <div class="card">
+        <h2>Total Students</h2>
+        <h1 id="total">3</h1>
+    </div>
+
+    <div class="card">
+        <h2>Active Students</h2>
+        <h1>3</h1>
+    </div>
+
+    <h2>Add New Student</h2>
+
+    <input type="text" id="studentName"
+           placeholder="Enter student name">
+
+    <input type="text" id="studentId"
+           placeholder="Enter student ID">
+
+    <button onclick="addStudent()">Add Student</button>
 
     <h2>Recent Students</h2>
-    <p>Kasun Perera</p>
-    <p>Nimal Silva</p>
-    <p>Amali Fernando</p>
+
+    <div id="students"></div>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
